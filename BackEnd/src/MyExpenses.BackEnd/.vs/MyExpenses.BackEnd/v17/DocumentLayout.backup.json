@@ -1,0 +1,1234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.api\\dependencys\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|solutionrelative:myexpenses.api\\dependencys\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|solutionrelative:myexpenses.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|solutionrelative:myexpenses.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.infrastructure\\core\\postgredbcontextfactorytimedesing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|solutionrelative:myexpenses.infrastructure\\core\\postgredbcontextfactorytimedesing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.infrastructure\\contexts\\postgredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|solutionrelative:myexpenses.infrastructure\\contexts\\postgredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.api\\controllers\\v1\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|solutionrelative:myexpenses.api\\controllers\\v1\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.api\\controllers\\v1\\pessoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|solutionrelative:myexpenses.api\\controllers\\v1\\pessoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.api\\controllers\\v1\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|solutionrelative:myexpenses.api\\controllers\\v1\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\cqrs\\responses\\responsegetbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\cqrs\\responses\\responsegetbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\comon\\genericresponses\\responsegetbyidbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\comon\\genericresponses\\responsegetbyidbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\comon\\genericresponses\\responsedeletebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\comon\\genericresponses\\responsedeletebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\comon\\genericresponses\\responseupdatebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\comon\\genericresponses\\responseupdatebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\comon\\genericresponses\\responselistbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\comon\\genericresponses\\responselistbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\comon\\genericresponses\\responsecreatebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\comon\\genericresponses\\responsecreatebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.api\\myexpenses.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B3346082-D40E-4BAB-B918-749B7B45A0AA}|MyExpenses.API\\MyExpenses.API.csproj|solutionrelative:myexpenses.api\\myexpenses.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\cqrs\\querys\\categoria\\categoriasgetallquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\cqrs\\querys\\categoria\\categoriasgetallquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\cqrs\\querys\\pessoa\\pessoasgetallquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\cqrs\\querys\\pessoa\\pessoasgetallquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\myexpenses.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\myexpenses.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\entitys\\transactionsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\entitys\\transactionsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\entitys\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\entitys\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\entitys\\pessoadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\entitys\\pessoadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\valueobjects\\pessoa\\nomedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\valueobjects\\pessoa\\nomedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\diagramas\\mer\\myexpenses.mer.v1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\diagramas\\mer\\myexpenses.mer.v1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\automapper\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\automapper\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\relatorios\\pessoareceitadespesadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\relatorios\\pessoareceitadespesadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\valueobjects\\transaction\\valordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\valueobjects\\transaction\\valordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\valueobjects\\valor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\valueobjects\\valor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\valueobjects\\transaction\\tipodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\valueobjects\\transaction\\tipodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\valueobjects\\tipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\valueobjects\\tipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\valueobjects\\categoria\\finalidadedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\valueobjects\\categoria\\finalidadedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\pessoa\\valueobjects\\nome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\pessoa\\valueobjects\\nome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\valueobjects\\pessoa\\idadedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\valueobjects\\pessoa\\idadedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\pessoa\\valueobjects\\idade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\pessoa\\valueobjects\\idade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\dtos\\valueobjects\\categoria\\descricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\dtos\\valueobjects\\categoria\\descricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\valueobjects\\descricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\valueobjects\\descricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\valueobjects\\finalidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\valueobjects\\finalidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\comon\\dtobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\comon\\dtobase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\entitys\\transacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\entitys\\transacoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\comon\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\comon\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.application\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9376E1B-67B7-4755-B810-C3A3BBD40AD6}|MyExpenses.Application\\MyExpenses.Application.csproj|solutionrelative:myexpenses.application\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.infrastructure\\repositorys\\transactionsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|solutionrelative:myexpenses.infrastructure\\repositorys\\transactionsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\service\\transactionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\service\\transactionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\interfaces\\itransactionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\interfaces\\itransactionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\interfaces\\itransactionsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\interfaces\\itransactionsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.infrastructure\\repositorys\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|solutionrelative:myexpenses.infrastructure\\repositorys\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.infrastructure\\unityofwork\\unityofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|solutionrelative:myexpenses.infrastructure\\unityofwork\\unityofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\responseevents\\transactioncadastradaresponseevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\responseevents\\transactioncadastradaresponseevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.infrastructure\\repositorys\\categoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|solutionrelative:myexpenses.infrastructure\\repositorys\\categoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\pessoa\\service\\pessoaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\pessoa\\service\\pessoaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\pessoa\\interfaces\\ipessoaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\pessoa\\interfaces\\ipessoaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\pessoa\\interfaces\\ipessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\pessoa\\interfaces\\ipessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\pessoa\\entitys\\pessoas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\pessoa\\entitys\\pessoas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\interfaces\\icategoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\interfaces\\icategoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\service\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\service\\categoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\interfaces\\icategoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\interfaces\\icategoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\events\\categoriaatualizadaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\events\\categoriaatualizadaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\entitys\\categorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\entitys\\categorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.infrastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|solutionrelative:myexpenses.infrastructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\events\\categoriacadastradaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\events\\categoriacadastradaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\handlers\\categoriaatualizadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\handlers\\categoriaatualizadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.infrastructure\\myexpenses.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1540275F-011A-4458-93A3-65EB551F1E0E}|MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj|solutionrelative:myexpenses.infrastructure\\myexpenses.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\pessoa\\handlers\\pessoadeletadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\pessoa\\handlers\\pessoadeletadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\handlers\\transationdeletadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\handlers\\transationdeletadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\handlers\\transactioncadastradahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\handlers\\transactioncadastradahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\events\\transactioncadastradaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\events\\transactioncadastradaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\events\\transactiondeletadaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\events\\transactiondeletadaevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\transacao\\responseevents\\transactiondeletadaresponseevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\transacao\\responseevents\\transactiondeletadaresponseevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\pessoa\\handlers\\pessoacadastradahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\pessoa\\handlers\\pessoacadastradahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\pessoa\\handlers\\pessoaatualizadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\pessoa\\handlers\\pessoaatualizadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|c:\\dotnet\\testes\\maxiprod\\myexpenses\\backend\\src\\myexpenses.backend\\myexpenses.domain\\agregates\\categoria\\handlers\\categoriacriadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34C874B-2549-44C0-9355-C058533FD75D}|MyExpenses.Domain\\MyExpenses.Domain.csproj|solutionrelative:myexpenses.domain\\agregates\\categoria\\handlers\\categoriacriadahandle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PostgreDbContextFactoryTimeDesing.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Core\\PostgreDbContextFactoryTimeDesing.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Infrastructure\\Core\\PostgreDbContextFactoryTimeDesing.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Core\\PostgreDbContextFactoryTimeDesing.cs",
+              "RelativeToolTip": "MyExpenses.Infrastructure\\Core\\PostgreDbContextFactoryTimeDesing.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwBMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T19:13:40.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\appsettings.json",
+              "RelativeDocumentMoniker": "MyExpenses.API\\appsettings.json",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\appsettings.json",
+              "RelativeToolTip": "MyExpenses.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-16T18:41:50.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Program.cs",
+              "RelativeDocumentMoniker": "MyExpenses.API\\Program.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Program.cs",
+              "RelativeToolTip": "MyExpenses.API\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:10:33.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Dependencys\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "MyExpenses.API\\Dependencys\\ServiceRegistration.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Dependencys\\ServiceRegistration.cs",
+              "RelativeToolTip": "MyExpenses.API\\Dependencys\\ServiceRegistration.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwDAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:11:16.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TransactionsController.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Controllers\\v1\\TransactionsController.cs",
+              "RelativeDocumentMoniker": "MyExpenses.API\\Controllers\\v1\\TransactionsController.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Controllers\\v1\\TransactionsController.cs",
+              "RelativeToolTip": "MyExpenses.API\\Controllers\\v1\\TransactionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:03:04.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Controllers\\v1\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "MyExpenses.API\\Controllers\\v1\\CategoriaController.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Controllers\\v1\\CategoriaController.cs",
+              "RelativeToolTip": "MyExpenses.API\\Controllers\\v1\\CategoriaController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAABQwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:55:56.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PostgreDbContext.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Contexts\\PostgreDbContext.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Infrastructure\\Contexts\\PostgreDbContext.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Contexts\\PostgreDbContext.cs",
+              "RelativeToolTip": "MyExpenses.Infrastructure\\Contexts\\PostgreDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAIBJwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:08:00.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResponseGetByID.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\CQRS\\Responses\\ResponseGetByID.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\CQRS\\Responses\\ResponseGetByID.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\CQRS\\Responses\\ResponseGetByID.cs",
+              "RelativeToolTip": "MyExpenses.Application\\CQRS\\Responses\\ResponseGetByID.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:44:43.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PessoaController.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Controllers\\v1\\PessoaController.cs",
+              "RelativeDocumentMoniker": "MyExpenses.API\\Controllers\\v1\\PessoaController.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\Controllers\\v1\\PessoaController.cs",
+              "RelativeToolTip": "MyExpenses.API\\Controllers\\v1\\PessoaController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAIBJwEoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:18:13.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MyExpenses.API.csproj",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\MyExpenses.API.csproj",
+              "RelativeDocumentMoniker": "MyExpenses.API\\MyExpenses.API.csproj",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.API\\MyExpenses.API.csproj",
+              "RelativeToolTip": "MyExpenses.API\\MyExpenses.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T17:18:13.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResponseCreateBase.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseCreateBase.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseCreateBase.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseCreateBase.cs",
+              "RelativeToolTip": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseCreateBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:14:30.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResponseListBase.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseListBase.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseListBase.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseListBase.cs",
+              "RelativeToolTip": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseListBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:19:48.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResponseGetByIDBase.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseGetByIDBase.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseGetByIDBase.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseGetByIDBase.cs",
+              "RelativeToolTip": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseGetByIDBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:22:29.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResponseUpdateBase.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseUpdateBase.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseUpdateBase.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseUpdateBase.cs",
+              "RelativeToolTip": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseUpdateBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:25:55.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResponseDeleteBase.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseDeleteBase.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseDeleteBase.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\GenericResponses\\ResponseDeleteBase.cs",
+              "RelativeToolTip": "MyExpenses.Application\\Comon\\GenericResponses\\ResponseDeleteBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:27:33.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CategoriasGetAllQuery.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\CQRS\\Querys\\Categoria\\CategoriasGetAllQuery.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\CQRS\\Querys\\Categoria\\CategoriasGetAllQuery.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\CQRS\\Querys\\Categoria\\CategoriasGetAllQuery.cs",
+              "RelativeToolTip": "MyExpenses.Application\\CQRS\\Querys\\Categoria\\CategoriasGetAllQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:18:11.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PessoasGetAllQuery.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\CQRS\\Querys\\Pessoa\\PessoasGetAllQuery.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\CQRS\\Querys\\Pessoa\\PessoasGetAllQuery.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\CQRS\\Querys\\Pessoa\\PessoasGetAllQuery.cs",
+              "RelativeToolTip": "MyExpenses.Application\\CQRS\\Querys\\Pessoa\\PessoasGetAllQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:17:56.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TransactionsDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\Entitys\\TransactionsDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\Entitys\\TransactionsDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\Entitys\\TransactionsDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\Entitys\\TransactionsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:00:29.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MyExpenses.MER.v1.png - PNG [551x259, 32 bits, PNG]",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Diagramas\\MER\\MyExpenses.MER.v1.png",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Diagramas\\MER\\MyExpenses.MER.v1.png",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Diagramas\\MER\\MyExpenses.MER.v1.png - PNG [551x259, 32 bits, PNG]",
+              "RelativeToolTip": "MyExpenses.Domain\\Diagramas\\MER\\MyExpenses.MER.v1.png - PNG [551x259, 32 bits, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-12-13T17:10:53.214Z",
+              "EditorCaption": " - PNG [551x259, 32 bits, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NomeDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Pessoa\\NomeDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\ValueObjects\\Pessoa\\NomeDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Pessoa\\NomeDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\ValueObjects\\Pessoa\\NomeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:06:17.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PessoaReceitaDespesaDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\Relatorios\\PessoaReceitaDespesaDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\Relatorios\\PessoaReceitaDespesaDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\Relatorios\\PessoaReceitaDespesaDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\Relatorios\\PessoaReceitaDespesaDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:12:12.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ValorDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Transaction\\ValorDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\ValueObjects\\Transaction\\ValorDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Transaction\\ValorDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\ValueObjects\\Transaction\\ValorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:10:32.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Valor.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\ValueObjects\\Valor.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\ValueObjects\\Valor.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\ValueObjects\\Valor.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\ValueObjects\\Valor.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:06:08.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MyExpenses.Application.csproj",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\MyExpenses.Application.csproj",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\MyExpenses.Application.csproj",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\MyExpenses.Application.csproj",
+              "RelativeToolTip": "MyExpenses.Application\\MyExpenses.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-15T13:41:00.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PessoaDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\Entitys\\PessoaDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\Entitys\\PessoaDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\Entitys\\PessoaDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\Entitys\\PessoaDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:30:32.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoriaDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\Entitys\\CategoriaDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\Entitys\\CategoriaDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\Entitys\\CategoriaDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\Entitys\\CategoriaDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:33:04.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\AutoMapper\\Mapper.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\AutoMapper\\Mapper.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\AutoMapper\\Mapper.cs",
+              "RelativeToolTip": "MyExpenses.Application\\AutoMapper\\Mapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:51:00.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TipoDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Transaction\\TipoDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\ValueObjects\\Transaction\\TipoDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Transaction\\TipoDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\ValueObjects\\Transaction\\TipoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:10:02.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Tipo.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\ValueObjects\\Tipo.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\ValueObjects\\Tipo.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\ValueObjects\\Tipo.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\ValueObjects\\Tipo.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T12:06:32.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FinalidadeDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Categoria\\FinalidadeDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\ValueObjects\\Categoria\\FinalidadeDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Categoria\\FinalidadeDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\ValueObjects\\Categoria\\FinalidadeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:08:13.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Nome.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\ValueObjects\\Nome.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Pessoa\\ValueObjects\\Nome.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\ValueObjects\\Nome.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Pessoa\\ValueObjects\\Nome.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:47:12.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IdadeDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Pessoa\\IdadeDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\ValueObjects\\Pessoa\\IdadeDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Pessoa\\IdadeDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\ValueObjects\\Pessoa\\IdadeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwBAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:06:40.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Idade.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\ValueObjects\\Idade.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Pessoa\\ValueObjects\\Idade.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\ValueObjects\\Idade.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Pessoa\\ValueObjects\\Idade.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwDkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:47:52.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DescricaoDto.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Categoria\\DescricaoDto.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\DTOs\\ValueObjects\\Categoria\\DescricaoDto.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\DTOs\\ValueObjects\\Categoria\\DescricaoDto.cs",
+              "RelativeToolTip": "MyExpenses.Application\\DTOs\\ValueObjects\\Categoria\\DescricaoDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:07:03.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Descricao.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\ValueObjects\\Descricao.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\ValueObjects\\Descricao.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\ValueObjects\\Descricao.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\ValueObjects\\Descricao.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAIBJwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:33:06.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Finalidade.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\ValueObjects\\Finalidade.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\ValueObjects\\Finalidade.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\ValueObjects\\Finalidade.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\ValueObjects\\Finalidade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T00:42:01.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DtoBase.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\DtoBase.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\Comon\\DtoBase.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Comon\\DtoBase.cs",
+              "RelativeToolTip": "MyExpenses.Application\\Comon\\DtoBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T14:04:23.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Transacoes.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Entitys\\Transacoes.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\Entitys\\Transacoes.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Entitys\\Transacoes.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\Entitys\\Transacoes.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAwwEIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:40:34.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Program.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Application\\Program.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Application\\Program.cs",
+              "RelativeToolTip": "MyExpenses.Application\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:39:46.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ITransactionsService.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Interfaces\\ITransactionsService.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\Interfaces\\ITransactionsService.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Interfaces\\ITransactionsService.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\Interfaces\\ITransactionsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:43:17.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TransactionsService.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Service\\TransactionsService.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\Service\\TransactionsService.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Service\\TransactionsService.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\Service\\TransactionsService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwB4AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:54:50.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EntityBase.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Comon\\EntityBase.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Comon\\EntityBase.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Comon\\EntityBase.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Comon\\EntityBase.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBJwAQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T02:07:55.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ITransactionsRepository.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Interfaces\\ITransactionsRepository.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\Interfaces\\ITransactionsRepository.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Interfaces\\ITransactionsRepository.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\Interfaces\\ITransactionsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:42:27.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UnityOfWork.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\UnityOfWork\\UnityOfWork.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Infrastructure\\UnityOfWork\\UnityOfWork.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\UnityOfWork\\UnityOfWork.cs",
+              "RelativeToolTip": "MyExpenses.Infrastructure\\UnityOfWork\\UnityOfWork.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:43:44.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TransactionsRepository.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Repositorys\\TransactionsRepository.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Infrastructure\\Repositorys\\TransactionsRepository.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Repositorys\\TransactionsRepository.cs",
+              "RelativeToolTip": "MyExpenses.Infrastructure\\Repositorys\\TransactionsRepository.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwEcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T02:10:54.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PessoaRepository.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Repositorys\\PessoaRepository.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Infrastructure\\Repositorys\\PessoaRepository.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Repositorys\\PessoaRepository.cs",
+              "RelativeToolTip": "MyExpenses.Infrastructure\\Repositorys\\PessoaRepository.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAmwDoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T02:10:35.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TransactionCadastradaResponseEvent.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\ResponseEvents\\TransactionCadastradaResponseEvent.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\ResponseEvents\\TransactionCadastradaResponseEvent.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\ResponseEvents\\TransactionCadastradaResponseEvent.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\ResponseEvents\\TransactionCadastradaResponseEvent.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:14:31.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CategoriaRepository.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Repositorys\\CategoriaRepository.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Infrastructure\\Repositorys\\CategoriaRepository.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Repositorys\\CategoriaRepository.cs",
+              "RelativeToolTip": "MyExpenses.Infrastructure\\Repositorys\\CategoriaRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAmwDUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T02:09:59.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "PessoaService.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Service\\PessoaService.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Pessoa\\Service\\PessoaService.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Service\\PessoaService.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Pessoa\\Service\\PessoaService.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAuwFsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T19:05:19.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IPessoaService.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Interfaces\\IPessoaService.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Pessoa\\Interfaces\\IPessoaService.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Interfaces\\IPessoaService.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Pessoa\\Interfaces\\IPessoaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T12:16:26.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IPessoaRepository.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Interfaces\\IPessoaRepository.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Pessoa\\Interfaces\\IPessoaRepository.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Interfaces\\IPessoaRepository.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Pessoa\\Interfaces\\IPessoaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:57:11.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Pessoas.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Entitys\\Pessoas.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Pessoa\\Entitys\\Pessoas.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Entitys\\Pessoas.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Pessoa\\Entitys\\Pessoas.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA9wCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:40:03.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ICategoriaRepository.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Interfaces\\ICategoriaRepository.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\Interfaces\\ICategoriaRepository.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Interfaces\\ICategoriaRepository.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\Interfaces\\ICategoriaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T01:01:18.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CategoriaService.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Service\\CategoriaService.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\Service\\CategoriaService.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Service\\CategoriaService.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\Service\\CategoriaService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwCIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T11:50:11.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ICategoriaService.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Interfaces\\ICategoriaService.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\Interfaces\\ICategoriaService.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Interfaces\\ICategoriaService.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\Interfaces\\ICategoriaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T01:00:49.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CategoriaAtualizadaEvent.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Events\\CategoriaAtualizadaEvent.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\Events\\CategoriaAtualizadaEvent.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Events\\CategoriaAtualizadaEvent.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\Events\\CategoriaAtualizadaEvent.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIBJwBMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T00:47:39.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Categorias.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Entitys\\Categorias.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\Entitys\\Categorias.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Entitys\\Categorias.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\Entitys\\Categorias.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBZwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T21:01:07.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Program.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Program.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Program.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T21:07:48.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Program.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Infrastructure\\Program.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\Program.cs",
+              "RelativeToolTip": "MyExpenses.Infrastructure\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T15:41:23.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CategoriaAtualizadaHandle.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Handlers\\CategoriaAtualizadaHandle.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\Handlers\\CategoriaAtualizadaHandle.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Handlers\\CategoriaAtualizadaHandle.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\Handlers\\CategoriaAtualizadaHandle.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T01:15:55.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "CategoriaCadastradaEvent.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Events\\CategoriaCadastradaEvent.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\Events\\CategoriaCadastradaEvent.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Events\\CategoriaCadastradaEvent.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\Events\\CategoriaCadastradaEvent.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwAsAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T00:46:59.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "MyExpenses.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj",
+              "RelativeToolTip": "MyExpenses.Infrastructure\\MyExpenses.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T15:42:47.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "PessoaDeletadaHandle.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaDeletadaHandle.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaDeletadaHandle.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaDeletadaHandle.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaDeletadaHandle.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T19:12:02.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "TransationDeletadaHandle.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Handlers\\TransationDeletadaHandle.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\Handlers\\TransationDeletadaHandle.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Handlers\\TransationDeletadaHandle.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\Handlers\\TransationDeletadaHandle.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:26:09.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "TransactionCadastradaHandle.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Handlers\\TransactionCadastradaHandle.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\Handlers\\TransactionCadastradaHandle.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Handlers\\TransactionCadastradaHandle.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\Handlers\\TransactionCadastradaHandle.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:25:42.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "TransactionDeletadaEvent.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Events\\TransactionDeletadaEvent.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\Events\\TransactionDeletadaEvent.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Events\\TransactionDeletadaEvent.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\Events\\TransactionDeletadaEvent.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:13:37.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "TransactionCadastradaEvent.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Events\\TransactionCadastradaEvent.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\Events\\TransactionCadastradaEvent.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\Events\\TransactionCadastradaEvent.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\Events\\TransactionCadastradaEvent.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:13:09.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "TransactionDeletadaResponseEvent.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\ResponseEvents\\TransactionDeletadaResponseEvent.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Transacao\\ResponseEvents\\TransactionDeletadaResponseEvent.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Transacao\\ResponseEvents\\TransactionDeletadaResponseEvent.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Transacao\\ResponseEvents\\TransactionDeletadaResponseEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T13:15:50.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "PessoaAtualizadaHandle.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaAtualizadaHandle.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaAtualizadaHandle.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaAtualizadaHandle.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaAtualizadaHandle.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T19:11:39.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "PessoaCadastradaHandle.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaCadastradaHandle.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaCadastradaHandle.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaCadastradaHandle.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Pessoa\\Handlers\\PessoaCadastradaHandle.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T19:11:11.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CategoriaCriadaHandle.cs",
+              "DocumentMoniker": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Handlers\\CategoriaCriadaHandle.cs",
+              "RelativeDocumentMoniker": "MyExpenses.Domain\\Agregates\\Categoria\\Handlers\\CategoriaCriadaHandle.cs",
+              "ToolTip": "C:\\dotnet\\Testes\\MaxiProd\\MyExpenses\\BackEnd\\src\\MyExpenses.BackEnd\\MyExpenses.Domain\\Agregates\\Categoria\\Handlers\\CategoriaCriadaHandle.cs",
+              "RelativeToolTip": "MyExpenses.Domain\\Agregates\\Categoria\\Handlers\\CategoriaCriadaHandle.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T01:15:03.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
